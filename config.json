@@ -1,0 +1,272 @@
+{
+  "California": {
+    "start_url": "https://www.cde.ca.gov/ta/ac/cm/acaddatafiles.asp",
+    "base_domain": "www.cde.ca.gov",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+      "Texas": {
+        "start_url": "https://rptsvr1.tea.texas.gov/perfreport/tapr/2025/index.html",
+        "base_domain": "tea.texas.gov",
+        "search_keywords": [
+          "data",
+          "download",
+          "report",
+          "campus",
+          "district"
+        ],
+        "file_year_pattern": "(2025|24-25)"
+      },
+  "New York": {
+    "start_url": "https://data.nysed.gov/downloads.php",
+    "base_domain": "data.nysed.gov",
+    "search_keywords": ["assessment", "school", "district", "data", "download"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "Florida": {
+    "start_url": "https://www.fldoe.org/accountability/assessments/k-12-student-assessment/results/",
+    "base_domain": "www.fldoe.org",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "Louisiana": {
+    "start_url": "https://www.louisianabelieves.com/data",
+    "base_domain": "www.louisianabelieves.com",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "Kentucky": {
+    "start_url": "https://www.education.ky.gov/Open-House/data/Pages/default.aspx",
+    "base_domain": "www.education.ky.gov",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "Colorado": {
+    "start_url": "https://www.cde.state.co.us/datapipeline/data-tools-and-reports",
+    "base_domain": "www.cde.state.co.us",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "Arizona": {
+    "start_url": "https://www.azed.gov/accountability-research/data",
+    "base_domain": "www.azed.gov",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "Ohio": {
+    "start_url": "https://reports.education.ohio.gov/overview",
+    "base_domain": "reports.education.ohio.gov",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "Wisconsin": {
+    "start_url": "https://dpi.wi.gov/data-reporting",
+    "base_domain": "dpi.wi.gov",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "Massachusetts": {
+    "start_url": "https://www.doe.mass.edu/accountability/",
+    "base_domain": "www.doe.mass.edu",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "Iowa": {
+    "start_url": "https://educate.iowa.gov/pk-12/data/education-statistics",
+    "base_domain": "educate.iowa.gov",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "Pennsylvania": {
+    "start_url": "https://www.education.pa.gov/DataAndReporting",
+    "base_domain": "www.education.pa.gov",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "Washington": {
+    "start_url": "https://ospi.k12.wa.us/data-reporting/data-portal",
+    "base_domain": "ospi.k12.wa.us",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "Wyoming": {
+    "start_url": "https://edu.wyoming.gov/data/",
+    "base_domain": "edu.wyoming.gov",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "Virginia": {
+    "start_url": "https://www.doe.virginia.gov/data-policy-funding/data-reports/",
+    "base_domain": "www.doe.virginia.gov",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "Tennessee": {
+    "start_url": "https://www.tn.gov/education/districts/federal-programs-and-oversight/data/data-downloads.html",
+    "base_domain": "www.tn.gov",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "South Dakota": {
+    "start_url": "https://doe.sd.gov/data-reporting/school-profiles.aspx",
+    "base_domain": "doe.sd.gov",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "Rhode Island": {
+    "start_url": "https://www.ride.ri.gov/data-accountability/data-reports-and-dashboards",
+    "base_domain": "www.ride.ri.gov",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "Oregon": {
+    "start_url": "https://www.oregon.gov/ode/educator-resources/assessment/pages/assessment-group-reports.aspx",
+    "base_domain": "www.oregon.gov",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "North Dakota": {
+    "start_url": "https://insights.nd.gov/Data",
+    "base_domain": "insights.nd.gov",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "New Jersey": {
+    "start_url": "https://www.nj.gov/education/data/",
+    "base_domain": "www.nj.gov",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "Georgia": {
+    "start_url": "https://gosa.georgia.gov/dashboards-data-report-card/downloadable-data",
+    "base_domain": "gosa.georgia.gov",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "Indiana": {
+    "start_url": "https://www.in.gov/doe/it/data-center-and-reports/",
+    "base_domain": "www.in.gov",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "Missouri": {
+    "start_url": "https://mcds.dese.mo.gov/Pages/default.aspx",
+    "base_domain": "mcds.dese.mo.gov",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "Minnesota": {
+    "start_url": "https://public.education.mn.gov/MDEAnalytics/DataTopic.jsp?TOPICID=1",
+    "base_domain": "public.education.mn.gov",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "Illinois": {
+    "start_url": "https://www.isbe.net/pages/illinois-state-report-card-data.aspx",
+    "base_domain": "www.isbe.net",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "Arkansas": {
+    "start_url": "https://dese.ade.arkansas.gov/Offices/public-school-accountability/",
+    "base_domain": "dese.ade.arkansas.gov",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "Utah": {
+    "start_url": "https://www.schools.utah.gov/data/reports",
+    "base_domain": "www.schools.utah.gov",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "Idaho": {
+    "start_url": "https://www.sde.idaho.gov/assessment/",
+    "base_domain": "www.sde.idaho.gov",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "South Carolina": {
+    "start_url": "https://ed.sc.gov/data/test-scores/",
+    "base_domain": "ed.sc.gov",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "North Carolina": {
+    "start_url": "https://www.dpi.nc.gov/districts-schools/accountability-and-testing/school-accountability-and-reporting",
+    "base_domain": "www.dpi.nc.gov",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "Nevada": {
+    "start_url": "http://nevadareportcard.com/di/",
+    "base_domain": "nevadareportcard.com",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "Alabama": {
+    "start_url": "https://www.alabamaachieves.org/reports-data/",
+    "base_domain": "www.alabamaachieves.org",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "Delaware": {
+    "start_url": "https://www.doe.k12.de.us/page/386",
+    "base_domain": "www.doe.k12.de.us",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "Michigan": {
+    "start_url": "https://www.mischooldata.org/",
+    "base_domain": "www.mischooldata.org",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "Oklahoma": {
+    "start_url": "https://oklaschools.com/",
+    "base_domain": "oklaschools.com",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "Maryland": {
+    "start_url": "https://reportcard.msde.maryland.gov/",
+    "base_domain": "reportcard.msde.maryland.gov",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "Connecticut": {
+    "start_url": "https://public-edsight.ct.gov/",
+    "base_domain": "public-edsight.ct.gov",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "Kansas": {
+    "start_url": "https://datacentral.ksde.org/report_gen.aspx?report_type=3",
+    "base_domain": "datacentral.ksde.org",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "Maine": {
+    "start_url": "https://www.maine.gov/doe/dashboard",
+    "base_domain": "www.maine.gov",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "Mississippi": {
+    "start_url": "https://www.mdek12.org/OSI/Acc",
+    "base_domain": "www.mdek12.org",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "New Hampshire": {
+    "start_url": "https://www.education.nh.gov/who-we-are/division-of-educator-and-analytic-resources/bureau-of-education-statistics",
+    "base_domain": "www.education.nh.gov",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  },
+  "West Virginia": {
+    "start_url": "https://zoomwv.k12.wv.us/Dashboard/portal/Home.jsp",
+    "base_domain": "zoomwv.k12.wv.us",
+    "search_keywords": ["assessment", "accountability", "download", "files", "data"],
+    "file_year_pattern": "(2025|24-25)"
+  }
+}
